@@ -17,12 +17,12 @@ DAEMON Intelligence — специальное агентство для час�
 
 | | |
 |---|---|
-| 🔎 **Intelligence & research** | OSINT, closed sources, background checks, risk assessment, leak monitoring |
-| 🔑 **Access recovery** | Recovering access to your own accounts and devices — within the law |
-| 📈 **Reputation management** | Surfacing the right narrative, pushing negatives down in search |
-| 🛡️ **Consulting** | OPSEC, information and personal security, financial and legal matters |
-| 💼 **Finance** | Company and account formation, asset protection, cash logistics, crypto conversion |
-| 🤝 **Deal escrow** | Escrow on high-value deals and due diligence on the parties |
+| 🔎 **Intelligence & research**<br>**Разведка и исследования** | OSINT, closed sources, background checks, risk assessment, leak monitoring<br>OSINT, закрытые источники, проверки людей и компаний, оценка рисков, мониторинг утечек |
+| 🔑 **Access recovery**<br>**Восстановление доступа** | Recovering access to your own accounts and devices — within the law<br>Восстановление доступа к собственным аккаунтам и устройствам — в рамках закона |
+| 📈 **Reputation management**<br>**Управление репутацией** | Surfacing the right narrative, pushing negatives down in search<br>Формирование нужной повестки, вытеснение негатива из поисковой выдачи |
+| 🛡️ **Consulting**<br>**Консалтинг** | OPSEC, information and personal security, financial and legal matters<br>OPSEC, информационная и личная безопасность, финансовые и юридические вопросы |
+| 💼 **Finance**<br>**Финансы** | Company and account formation, asset protection, cash logistics, crypto conversion<br>Регистрация компаний и счетов, защита активов, логистика наличных, конвертация криптовалюты |
+| 🤝 **Deal escrow**<br>**Эскроу сделок** | Escrow on high-value deals and due diligence on the parties<br>Эскроу крупных сделок и проверка сторон |
 
 ---
 
@@ -35,7 +35,8 @@ DAEMON Intelligence — специальное агентство для час�
 ---
 
 <p align="center">
-  <b>10+ years</b> team experience · <b>24/7</b> availability · <b>NDA</b> before we start · <b>EN · RU</b>
+  <b>10+ years</b> team experience / <b>10+ лет</b> опыта команды<br>
+  <b>24/7</b> availability / <b>24/7</b> на связи · <b>NDA</b> before we start / <b>NDA</b> до начала работ · <b>EN · RU</b>
 </p>
 
 ---
@@ -48,5 +49,5 @@ DAEMON Intelligence — специальное агентство для час�
 - ✉️ **E-mail** — `contact@daemon-intelligence.com`
 - ✈️ **Telegram** — [@Daemon_Intelligence](https://t.me/Daemon_Intelligence)
 - 🟩 **Matrix** — `@daemon_intelligence:matrix.org`
-- 🔐 **Session · SimpleX** — on request / по запросу *(high security)*
-- 🔑 **PGP** — `gpg --locate-keys contact@daemon-intelligence.com`<br>Fingerprint: `FADF 9F54 50E8 6682 32BE 71F3 E732 8150 E7C0 21B3`
+- 🔐 **Session · SimpleX** — on request / по запросу *(high security / высокая защита)*
+- 🔑 **PGP** — `gpg --locate-keys contact@daemon-intelligence.com`<br>Fingerprint / Отпечаток: `FADF 9F54 50E8 6682 32BE 71F3 E732 8150 E7C0 21B3`
