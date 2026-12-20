@@ -1,53 +1,67 @@
-<h1 align="center">DAEMON INTELLIGENCE</h1>
-<p align="center">
-  <a href="https://daemon-intelligence.com">daemon-intelligence.com</a>
-</p>
+# DAEMON Intelligence
 
----
+[daemon-intelligence.com](https://daemon-intelligence.com) · [English](#english) · [Русский](#русский)
 
-### About us / О нас
+## English
 
-DAEMON Intelligence is a special agency for private clients and businesses. Intelligence, access, reputation, consulting, finance and escrow — all handled under one roof.
+We work for private clients and companies. Most of what we do is research: finding out who you are
+really dealing with, checking a company before a deal, watching for leaks. We also help people get
+back into their own accounts and devices, fix how they show up in search, and sort out security,
+money and paperwork.
 
-DAEMON Intelligence — специальное агентство для частных клиентов и бизнеса. Разведка, доступ, репутация, консалтинг, финансы и эскроу — всё под одной крышей.
+What we do:
 
----
+- Research and background checks on people and companies, from open and closed sources. Risk
+  assessment and leak monitoring.
+- Access recovery for your own accounts and devices, within the law.
+- Reputation work: getting your side of the story seen and pushing negative results down in search.
+- Consulting on OPSEC, personal and information security, financial and legal questions.
+- Finance: company and account formation, asset protection, cash logistics, crypto conversion.
+- Escrow for high-value deals, with due diligence on both parties.
 
-### 🧭 Areas of expertise / Направления
+The team has over ten years of experience. We're reachable any time, sign an NDA before any work
+starts, and speak English and Russian. Every case is handled quietly and leaves as little trace as
+we can manage.
 
-| | |
-|---|---|
-| 🔎 **Intelligence & research**<br>**Разведка и исследования** | OSINT, closed sources, background checks, risk assessment, leak monitoring<br>OSINT, закрытые источники, проверки людей и компаний, оценка рисков, мониторинг утечек |
-| 🔑 **Access recovery**<br>**Восстановление доступа** | Recovering access to your own accounts and devices — within the law<br>Восстановление доступа к собственным аккаунтам и устройствам — в рамках закона |
-| 📈 **Reputation management**<br>**Управление репутацией** | Surfacing the right narrative, pushing negatives down in search<br>Формирование нужной повестки, вытеснение негатива из поисковой выдачи |
-| 🛡️ **Consulting**<br>**Консалтинг** | OPSEC, information and personal security, financial and legal matters<br>OPSEC, информационная и личная безопасность, финансовые и юридические вопросы |
-| 💼 **Finance**<br>**Финансы** | Company and account formation, asset protection, cash logistics, crypto conversion<br>Регистрация компаний и счетов, защита активов, логистика наличных, конвертация криптовалюты |
-| 🤝 **Deal escrow**<br>**Эскроу сделок** | Escrow on high-value deals and due diligence on the parties<br>Эскроу крупных сделок и проверка сторон |
+### Getting in touch
 
----
+In your first message, describe the task in a line or two. Please leave out names, documents and
+details for now. Encrypted channels are preferred.
 
-<h3 align="center">🔒 Confidentiality above all / Конфиденциальность превыше всего</h3>
-<p align="center">
-  Full anonymity and the lightest possible trace on every case.<br>
-  Полная анонимность и минимальный след в каждом деле.
-</p>
+- Email: `contact@daemon-intelligence.com`
+- Telegram: [@Daemon_Intelligence](https://t.me/Daemon_Intelligence)
+- Matrix: `@daemon_intelligence:matrix.org`
+- Session or SimpleX: ask us for the address
+- PGP: `gpg --locate-keys contact@daemon-intelligence.com`, fingerprint
+  `D8C9 F3C9 45B3 D778 B550  F88E 5B26 E218 B309 9BE1`
 
----
+## Русский
 
-<p align="center">
-  <b>10+ years</b> team experience / <b>10+ лет</b> опыта команды<br>
-  <b>24/7</b> availability / <b>24/7</b> на связи · <b>NDA</b> before we start / <b>NDA</b> до начала работ · <b>EN · RU</b>
-</p>
+Мы работаем с частными клиентами и компаниями. В основном это исследования: выяснить, с кем вы на
+самом деле имеете дело, проверить компанию перед сделкой, следить за утечками. Ещё помогаем вернуть
+доступ к собственным аккаунтам и устройствам, привести в порядок выдачу в поиске и разобраться
+с вопросами безопасности, денег и документов.
 
----
+Чем занимаемся:
 
-### 📫 Contact / Контакты
+- Проверки людей и компаний по открытым и закрытым источникам, оценка рисков, мониторинг утечек.
+- Восстановление доступа к вашим собственным аккаунтам и устройствам, в рамках закона.
+- Работа с репутацией: чтобы ваша позиция была видна, а негатив уходил ниже в поисковой выдаче.
+- Консультации по OPSEC, личной и информационной безопасности, финансовым и юридическим вопросам.
+- Финансы: регистрация компаний и счетов, защита активов, логистика наличных, конвертация криптовалюты.
+- Эскроу крупных сделок с проверкой обеих сторон.
 
-> First message: a line or two about the task — no names, documents or details yet. Encrypted channels preferred.
-> Первое сообщение: пара строк о задаче — пока без имён, документов и деталей. Предпочтительны шифрованные каналы.
+У команды больше десяти лет опыта. Мы на связи в любое время, подписываем NDA до начала работы,
+говорим по-русски и по-английски. Каждое дело ведём тихо и стараемся оставить как можно меньше следов.
 
-- ✉️ **E-mail** — `contact@daemon-intelligence.com`
-- ✈️ **Telegram** — [@Daemon_Intelligence](https://t.me/Daemon_Intelligence)
-- 🟩 **Matrix** — `@daemon_intelligence:matrix.org`
-- 🔐 **Session · SimpleX** — on request / по запросу *(high security / высокая защита)*
-- 🔑 **PGP** — `gpg --locate-keys contact@daemon-intelligence.com`<br>Fingerprint / Отпечаток: `FADF 9F54 50E8 6682 32BE 71F3 E732 8150 E7C0 21B3`
+### Как связаться
+
+В первом сообщении опишите задачу в паре строк. Имена, документы и подробности пока не присылайте.
+Лучше писать через шифрованные каналы.
+
+- Почта: `contact@daemon-intelligence.com`
+- Telegram: [@Daemon_Intelligence](https://t.me/Daemon_Intelligence)
+- Matrix: `@daemon_intelligence:matrix.org`
+- Session или SimpleX: адрес дадим по запросу
+- PGP: `gpg --locate-keys contact@daemon-intelligence.com`, отпечаток
+  `D8C9 F3C9 45B3 D778 B550  F88E 5B26 E218 B309 9BE1`
